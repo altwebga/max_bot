@@ -1,0 +1,17 @@
+{
+	"type": "module",
+	"scripts": {
+		"build": "tsc",
+		"start": "npm run build && node dist/bot.js",
+		"dev": "tsc --watch --preserveWatchOutput",
+		"check": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@maxhub/max-bot-api": "^0.2.2",
+		"dotenv": "^17.4.2"
+	},
+	"devDependencies": {
+		"@types/node": "^26.0.0",
+		"typescript": "^6.0.3"
+	}
+}
